@@ -3,7 +3,10 @@
 Projekt laboratoryjny na zajęcia z przedmiotu Tworzenie aplikacji z wykorzystaniem IDE oraz wsparciem AI (TAZW, WWSI, studia podyplomowe).  
 Eksperyment porównuje cztery metryki odległości/podobieństwa dostępne w Qdrant na zbiorze danych 20 studentów z semantycznymi embeddingami tekstu.
 
-Pełne wyniki i wnioski: [`raport.md`](raport.md)
+| Raport | Opis |
+|---|---|
+| [`raport.md`](raport.md) | Eksperyment 1 — reprezentacja skrótowa (imię + kierunek + rok + GPA), 3 zapytania testowe |
+| [`raport2.md`](raport2.md) | Eksperyment 2 — bogate opisy prozą, 8 zapytań testowych, analiza wpływu języka zapytania |
 
 ---
 
@@ -29,7 +32,8 @@ Pełne wyniki i wnioski: [`raport.md`](raport.md)
 │   └── search.ts     # Wykonuje zapytania testowe we wszystkich metrykach
 ├── local_cache/
 │   └── fast-all-MiniLM-L6-v2/   # Model ONNX — pobierany automatycznie przy pierwszym uruchomieniu, nie commitowany do repo
-├── raport.md         # Pełny raport z wynikami eksperymentu
+├── raport.md         # Eksperyment 1 — reprezentacja skrótowa, 3 zapytania
+├── raport2.md        # Eksperyment 2 — bogate opisy, 8 zapytań, analiza PL vs EN
 ├── package.json
 └── tsconfig.json
 ```
@@ -69,12 +73,14 @@ npm run search
 
 **`populate.ts`**
 - Usuwa stare kolekcje (jeśli istnieją) i tworzy 4 nowe: `students_cosine`, `students_euclid`, `students_dot`, `students_manhattan`
-- Generuje lokalnie 384-wymiarowe embeddingi dla 20 opisów studentów (model `all-MiniLM-L6-v2` przez ONNX Runtime)
+- Każdy student posiada bogate pole `description` (~60–90 słów) zawierające zainteresowania badawcze, narzędzia, cele kariery i hobby — stanowi ono źródło embeddingu
+- Generuje lokalnie 384-wymiarowe embeddingi z pola `description` (model `all-MiniLM-L6-v2` przez ONNX Runtime)
 - Zapisuje identyczne wektory do każdej kolekcji — jedyną różnicą jest skonfigurowana metryka odległości
+- Pole `description` jest też przechowywane w `payload`, by było dostępne w wynikach wyszukiwania
 
 **`search.ts`**
-- Wykonuje 6 zapytań (3 tematy × 2 języki: PL/EN) w każdej z 4 kolekcji
-- Wypisuje top-10 wyników z rankingiem i score'em dla każdej kombinacji metryka × zapytanie
+- Wykonuje 16 zapytań (8 tematów × 2 języki: PL/EN) w każdej z 4 kolekcji
+- Wypisuje top-3 wyników na konsoli i zbiera pełne top-10 dla każdej kombinacji metryka × zapytanie
 
 ---
 
@@ -96,6 +102,11 @@ npm run search
 | 1 | Student AI z wysoką średnią | *student sztucznej inteligencji z wysoką średnią* | *artificial intelligence student with high GPA* |
 | 2 | Dobry student | *dobry student* | *good student* |
 | 3 | Matematyka i fizyka | *matematyka i fizyka* | *mathematics and physics* |
+| 4 | Bezpieczeństwo i ethical hacking | *student zainteresowany bezpieczeństwem sieci i hackingiem etycznym* | *student interested in network security and ethical hacking* |
+| 5 | NLP i analiza tekstu | *przetwarzanie języka naturalnego i analiza tekstu* | *natural language processing and text analysis* |
+| 6 | Startup / przedsiębiorczość | *student chcący założyć startup lub pracować w małej firmie technologicznej* | *student who wants to work at a startup or found their own tech company* |
+| 7 | Computer vision | *rozpoznawanie obrazów i sieci neuronowe do analizy wizualnej* | *image recognition and neural networks for visual analysis* |
+| 8 | Inżynieria danych / ETL | *inżynieria danych, ETL i hurtownie danych* | *data engineering, ETL pipelines and data warehousing* |
 
 ---
 
