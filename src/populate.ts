@@ -59,6 +59,8 @@ const students = [
     major: "Computer Science",
     gpa: 4.8,
     year: 3,
+    description:
+      "Anna is a highly motivated third-year Computer Science student with a strong passion for cloud computing and full-stack web development. She builds personal projects using React and Node.js, contributes to open-source repositories on GitHub, and aspires to become a software architect at a tech startup. In her free time she enjoys competitive programming and hackathons.",
   },
   {
     id: 2,
@@ -67,6 +69,8 @@ const students = [
     major: "Mathematics",
     gpa: 4.2,
     year: 4,
+    description:
+      "Piotr is a fourth-year Mathematics student fascinated by number theory, combinatorics, and cryptographic algorithms. He participates in mathematical olympiads and is currently writing his thesis on elliptic curve cryptography. He plans to pursue a PhD and later work in quantitative finance or cryptography research.",
   },
   {
     id: 3,
@@ -75,6 +79,8 @@ const students = [
     major: "Data Science",
     gpa: 4.6,
     year: 2,
+    description:
+      "Maria is a second-year Data Science student with a keen interest in exploratory data analysis, data visualisation, and storytelling with data. She is proficient in Python and R, and loves working with real-world datasets on topics such as climate change and public health. She aims to work as a data analyst or BI engineer after graduation.",
   },
   {
     id: 4,
@@ -83,6 +89,8 @@ const students = [
     major: "Computer Science",
     gpa: 3.9,
     year: 5,
+    description:
+      "Tomasz is a fifth-year Computer Science student specialising in embedded systems and IoT. He has hands-on experience programming microcontrollers in C and Rust, and has built several smart-home automation projects. He is currently completing an internship at an automotive software company and plans to work in the automotive or robotics industry.",
   },
   {
     id: 5,
@@ -91,6 +99,8 @@ const students = [
     major: "Artificial Intelligence",
     gpa: 4.9,
     year: 3,
+    description:
+      "Karolina is an exceptional third-year Artificial Intelligence student with top grades and a deep passion for deep learning, natural language processing, and large language models. She has published a paper on transformer-based text classification and actively participates in AI research groups. Her goal is to work at a leading AI research lab such as DeepMind or OpenAI.",
   },
   {
     id: 6,
@@ -99,6 +109,8 @@ const students = [
     major: "Software Engineering",
     gpa: 4.1,
     year: 2,
+    description:
+      "Michał is a second-year Software Engineering student focused on agile development practices, clean code principles, and test-driven development. He is building a mobile app as a side project using Flutter and Firebase, and is interested in DevOps and CI/CD pipelines. He hopes to join a product-focused software company after finishing his studies.",
   },
   {
     id: 7,
@@ -107,6 +119,8 @@ const students = [
     major: "Data Science",
     gpa: 4.5,
     year: 4,
+    description:
+      "Natalia is a fourth-year Data Science student specialising in machine learning for healthcare applications. She is working on her thesis about predicting patient readmission using electronic health records. She is skilled in scikit-learn, XGBoost, and SQL, and volunteers as a data literacy instructor at a local non-profit organisation.",
   },
   {
     id: 8,
@@ -115,6 +129,8 @@ const students = [
     major: "Mathematics",
     gpa: 3.7,
     year: 1,
+    description:
+      "Jakub is a first-year Mathematics student who is still finding his footing academically. He has a natural curiosity for mathematical puzzles and game theory. Outside of studies he is an avid chess player and participates in the university chess club. He is exploring whether to combine mathematics with computer science in the future.",
   },
   {
     id: 9,
@@ -123,6 +139,8 @@ const students = [
     major: "Artificial Intelligence",
     gpa: 4.7,
     year: 3,
+    description:
+      "Aleksandra is a talented third-year Artificial Intelligence student with a strong focus on computer vision and image recognition. She has completed internships at two tech companies where she trained convolutional neural networks for defect detection in manufacturing. She is also interested in ethical AI and responsible deployment of machine learning systems.",
   },
   {
     id: 10,
@@ -131,6 +149,8 @@ const students = [
     major: "Software Engineering",
     gpa: 4.0,
     year: 5,
+    description:
+      "Łukasz is a fifth-year Software Engineering student with extensive practical experience gained through multiple internships. He specialises in backend development with Java and Spring Boot, microservices architecture, and Kubernetes-based deployments. He has mentored junior students in the university coding club and is preparing to take on a senior developer role after graduation.",
   },
   {
     id: 11,
@@ -139,6 +159,8 @@ const students = [
     major: "Cybersecurity",
     gpa: 4.3,
     year: 2,
+    description:
+      "Zofia is a second-year Cybersecurity student with a particular interest in network security, penetration testing, and Capture The Flag competitions. She regularly participates in CTF events and has achieved top rankings in several national competitions. She is working towards her CEH certification and dreams of becoming an ethical hacker or red team specialist.",
   },
   {
     id: 12,
@@ -147,6 +169,8 @@ const students = [
     major: "Computer Science",
     gpa: 3.8,
     year: 4,
+    description:
+      "Bartosz is a fourth-year Computer Science student with a growing interest in game development and computer graphics. He uses Unity and Unreal Engine to build 3D games as a hobby and is studying rendering algorithms and shader programming. He hopes to land a position at a game studio after completing his degree.",
   },
   {
     id: 13,
@@ -155,6 +179,8 @@ const students = [
     major: "Data Science",
     gpa: 4.7,
     year: 3,
+    description:
+      "Weronika is a third-year Data Science student passionate about natural language processing and text mining. She has developed sentiment analysis tools for Polish social media data and is experimenting with fine-tuning multilingual language models. She is active in the university AI club and mentors first-year students in Python programming.",
   },
   {
     id: 14,
@@ -163,6 +189,8 @@ const students = [
     major: "Artificial Intelligence",
     gpa: 4.1,
     year: 5,
+    description:
+      "Damian is a fifth-year Artificial Intelligence student focusing on reinforcement learning and autonomous agents. His thesis explores reward shaping techniques for robotic navigation tasks simulated in ROS. He has collaborated with the university robotics lab and plans to continue his research in a doctoral programme focused on autonomous systems.",
   },
   {
     id: 15,
@@ -171,6 +199,8 @@ const students = [
     major: "Mathematics",
     gpa: 4.5,
     year: 1,
+    description:
+      "Olga is a gifted first-year Mathematics student who already demonstrates exceptional aptitude for abstract algebra and mathematical analysis. She was a national mathematics olympiad finalist in high school. She is interested in the intersection of mathematics and data science, and is taking extra elective courses in statistics and probability theory.",
   },
   {
     id: 16,
@@ -179,6 +209,8 @@ const students = [
     major: "Software Engineering",
     gpa: 3.6,
     year: 3,
+    description:
+      "Szymon is a third-year Software Engineering student who balances his studies with running a small freelance web development business. He builds websites for local clients using WordPress and custom PHP solutions. While his academic results are modest, his practical business experience gives him strong client communication and project management skills.",
   },
   {
     id: 17,
@@ -187,6 +219,8 @@ const students = [
     major: "Cybersecurity",
     gpa: 4.8,
     year: 2,
+    description:
+      "Iga is an outstanding second-year Cybersecurity student with near-perfect grades and a strong background in digital forensics and malware analysis. She has already completed a part-time internship at a national CERT team and is proficient in reverse engineering tools such as Ghidra and IDA Pro. She aims to specialise in incident response and threat intelligence.",
   },
   {
     id: 18,
@@ -195,6 +229,8 @@ const students = [
     major: "Data Science",
     gpa: 3.9,
     year: 5,
+    description:
+      "Krzysztof is a mature fifth-year Data Science student who previously worked as a business analyst before returning to university. He brings a practical, business-oriented perspective to data problems and specialises in building data pipelines, ETL workflows, and dashboards in Power BI and Tableau. He is looking for a data engineer or analytics engineer role in the financial sector.",
   },
   {
     id: 19,
@@ -203,6 +239,8 @@ const students = [
     major: "Artificial Intelligence",
     gpa: 4.6,
     year: 3,
+    description:
+      "Paulina is a third-year Artificial Intelligence student with a strong interest in generative AI models, diffusion networks, and creative applications of machine learning such as music and image generation. She runs a blog about AI art and regularly experiments with Stable Diffusion and audio synthesis tools. She wants to bridge the gap between AI research and creative industries.",
   },
   {
     id: 20,
@@ -211,14 +249,14 @@ const students = [
     major: "Computer Science",
     gpa: 4.2,
     year: 4,
+    description:
+      "Radosław is a fourth-year Computer Science student with a strong focus on distributed systems and database engineering. He has experience with PostgreSQL, Redis, and Apache Kafka, and is writing his thesis on consistency models in distributed key-value stores. He is interested in working on large-scale backend infrastructure at a cloud provider or a fintech company.",
   },
 ];
 
-// Text to embed — equivalent of Python's Document(text=..., model=...)
-// The local model turns this text into a 384-dim vector
-const documents = students.map(
-  (s) => `${s.name} studies ${s.major}, year ${s.year}, GPA ${s.gpa}`,
-);
+// Text to embed — rich natural-language descriptions provide much better semantic coverage
+// than a short structured string; students with similar interests will cluster together
+const documents = students.map((s) => s.description);
 console.log(`Generating embeddings for ${documents.length} students...`);
 documents.forEach((doc, i) =>
   console.log(`  [${i + 1}/${documents.length}] ${doc}`),
@@ -242,6 +280,7 @@ const points = students.map((s, i) => ({
     major: s.major,
     gpa: s.gpa,
     year: s.year,
+    description: s.description,
   },
 }));
 

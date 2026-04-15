@@ -47,6 +47,36 @@ const QUERY_PAIRS = [
     pl: "matematyka i fizyka",
     en: "mathematics and physics",
   },
+  {
+    id: 4,
+    topic: "Bezpieczeństwo i hacking etyczny",
+    pl: "student zainteresowany bezpieczeństwem sieci i hackingiem etycznym",
+    en: "student interested in network security and ethical hacking",
+  },
+  {
+    id: 5,
+    topic: "Przetwarzanie języka naturalnego / NLP",
+    pl: "przetwarzanie języka naturalnego i analiza tekstu",
+    en: "natural language processing and text analysis",
+  },
+  {
+    id: 6,
+    topic: "Praca w startupsie / przedsiębiorczość",
+    pl: "student chcący założyć startup lub pracować w małej firmie technologicznej",
+    en: "student who wants to work at a startup or found their own tech company",
+  },
+  {
+    id: 7,
+    topic: "Wizja komputerowa i rozpoznawanie obrazów",
+    pl: "rozpoznawanie obrazów i sieci neuronowe do analizy wizualnej",
+    en: "image recognition and neural networks for visual analysis",
+  },
+  {
+    id: 8,
+    topic: "Inżynieria danych i pipeline'y",
+    pl: "inżynieria danych, ETL i hurtownie danych",
+    en: "data engineering, ETL pipelines and data warehousing",
+  },
 ] as const;
 
 const TOP_K = 10;
